@@ -1,0 +1,262 @@
+
+/* =========================
+   GLOBAL SETTINGS
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #eeeeef;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+
+/* =========================
+   BACKGROUND PORTRAIT
+========================= */
+
+.hero-image {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    z-index: -2;
+}
+
+.hero-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: rgba(255, 255, 255, 0.15);
+    z-index: -1;
+    pointer-events: none;
+}
+
+
+/* =========================
+   HEADER
+========================= */
+
+.header {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 25px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 20;
+}
+
+.logo {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    background: #171923;
+    color: #f04468;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.header-button {
+    padding: 12px 25px;
+    border: 1px solid #171923;
+    border-radius: 30px;
+    color: #171923;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    position: relative;
+    min-height: 100vh;
+    width: 100%;
+}
+
+
+/* =========================
+   LEFT INTRODUCTION
+========================= */
+
+.hero-content {
+    position: absolute;
+    top: 50%;
+    left: 5%;
+    transform: translateY(-50%);
+    width: 420px;
+    max-width: 40%;
+    z-index: 5;
+}
+
+.hero-label {
+    color: #777b8d;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 25px;
+}
+
+.hero-content h1 {
+    font-size: clamp(38px, 4.3vw, 62px);
+    font-weight: 800;
+    color: #171717;
+    line-height: 1.1;
+    margin-bottom: 22px;
+}
+
+.hero-content h1 span {
+    color: #f04468;
+}
+
+.hero-description {
+    color: #555566;
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+}
+
+.download-button {
+    display: inline-block;
+    padding: 14px 28px;
+    background: #f04468;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-size: 12px;
+    font-weight: bold;
+    letter-spacing: 1px;
+    transition: 0.3s;
+}
+
+.download-button:hover {
+    background: #171923;
+    transform: translateY(-3px);
+}
+
+
+/* =========================
+   SPECIALIST PANEL
+========================= */
+
+.specialist-box {
+    position: absolute;
+    top: 50%;
+    right: 5%;
+    transform: translateY(-50%);
+    width: 260px;
+    padding: 25px;
+    background: rgba(20, 25, 40, 0.94);
+    border: 1px solid #59647a;
+    border-radius: 16px;
+    box-shadow: 0 12px 35px rgba(0, 0, 0, 0.25);
+    z-index: 10;
+}
+
+.specialist-box h2 {
+    color: white;
+    font-size: 16px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.specialist-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px;
+    margin-bottom: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.25);
+    border-radius: 8px;
+    background: rgba(255, 255, 255, 0.06);
+}
+
+.specialist-item span {
+    color: #35d399;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.specialist-item p {
+    color: white;
+    font-size: 14px;
+}
+
+
+/* =========================
+   MOBILE RESPONSIVENESS
+========================= */
+
+@media (max-width: 768px) {
+
+    .hero {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 30px;
+        padding: 110px 6% 40px;
+    }
+
+    .hero-content {
+        position: relative;
+        top: auto;
+        left: auto;
+        transform: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .hero-content h1 {
+        font-size: 42px;
+    }
+
+    .specialist-box {
+        position: relative;
+        top: auto;
+        right: auto;
+        transform: none;
+        width: 100%;
+    }
+
+    .hero-image img {
+        object-position: center top;
+    }
+
+}
+/* ANIMATED PROFESSIONAL TITLE */
+
+.animated-role {
+    color: #f04468;
+    font-size: 19px;
+    font-weight: 700;
+    margin-bottom: 18px;
+    min-height: 25px;
+    letter-spacing: 0.5px;
+}
